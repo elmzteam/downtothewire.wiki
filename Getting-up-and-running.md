@@ -1,0 +1,46 @@
+## Requirements:
+- `git`
+- `node 6.x.x`
+- `npm`
+- `mongodb`
+
+To install requirements: `brew install git node mongodb` (recommended)
+
+Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/download/current/), and [mongo](https://www.mongodb.com/download-center) manually.
+
+## Setup
+
+1. Clone to your local machine `git clone https://github.com/elmzteam/downtothewire.git`
+2. Open directory in terminal
+3. Install node packages: `npm install`
+4. For admin panel support, export API key: `export AUTH_SECRET=[insert key here]`
+
+## Starting the server
+
+1. Start mongo: `mongod` (background if necessary)
+2. Run script: `npm start`
+
+## Troubleshooting
+
+### Before trying these solutions, try rebuilding `node_modules`!
+Run `rm -rf node_modules; npm install`
+
+> Error: Could not locate the bindings file. Tried:
+...Or something similar means you didn't attempt the above. Can be caused by modules being compiled for an older version of node that broke with a node update.
+
+> Error: connect ECONNREFUSED 127.0.0.1:27017
+Start mongodb (`mongo`) before running `npm start`
+
+> Missing authentication variable. Authentication will be unavailable.
+Export API key in order to use admin functionality: `export AUTH_SECRET=[insert key here]`
+
+> TypeError: Cannot read property 'count' of undefined
+"That shouldn't happen" but you can initialize the posts collection as follows: (have `mongod` running)
+```
+mongo
+> db.posts.insert({})
+> db.posts.remove({})
+```
+
+> My error isn't listed here
+If rebuilding `node_modules` and nuking the database don't help, submit an issue and update this page with the fix!
