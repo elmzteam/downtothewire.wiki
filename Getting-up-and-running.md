@@ -41,10 +41,9 @@ Export API key in order to use admin functionality: `export AUTH_SECRET=[insert 
 > TypeError: Cannot read property 'count' of undefined
 
 "That shouldn't happen" but you can initialize the posts collection as follows: (have `mongod` running)
-```
+```sh
 mongo
-> db.posts.insert({})
-> db.posts.remove({})
+> db.createCollection("posts")
 ```
 
 > My error isn't listed here
