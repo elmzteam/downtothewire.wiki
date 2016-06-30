@@ -23,8 +23,13 @@ Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/d
 
 ## Troubleshooting
 
-### Before trying these solutions, try rebuilding `node_modules`!
+**Before trying the following solutions, try rebuilding node_modules!**
+
 To rebuild, run `rm -rf node_modules && npm install` on the repository's root directory.
+
+Also ensure `node --version` is greater than 6. If it's not, install the latest version of `node 6.x.x`.
+
+### Common errors
 
 > Error: Could not locate the bindings file. Tried:
 
