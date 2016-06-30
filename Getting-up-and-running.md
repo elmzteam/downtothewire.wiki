@@ -19,6 +19,7 @@ Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/d
 
 1. Start mongo: `mongod` (background if necessary)
 2. Run script: `npm start`
+3. Visit the homepage at [http://localhost:3000](http://localhost:3000)!
 
 ## Troubleshooting
 
