@@ -26,15 +26,19 @@ Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/d
 Run `rm -rf node_modules; npm install`
 
 > Error: Could not locate the bindings file. Tried:
+
 ...Or something similar means you didn't attempt the above. Can be caused by modules being compiled for an older version of node that broke with a node update.
 
 > Error: connect ECONNREFUSED 127.0.0.1:27017
+
 Start mongodb (`mongo`) before running `npm start`
 
 > Missing authentication variable. Authentication will be unavailable.
+
 Export API key in order to use admin functionality: `export AUTH_SECRET=[insert key here]`
 
 > TypeError: Cannot read property 'count' of undefined
+
 "That shouldn't happen" but you can initialize the posts collection as follows: (have `mongod` running)
 ```
 mongo
@@ -43,4 +47,5 @@ mongo
 ```
 
 > My error isn't listed here
+
 If rebuilding `node_modules` and nuking the database don't help, submit an issue and update this page with the fix!
