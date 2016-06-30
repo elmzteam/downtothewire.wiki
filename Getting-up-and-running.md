@@ -32,7 +32,7 @@ Run `rm -rf node_modules; npm install`
 
 > Error: connect ECONNREFUSED 127.0.0.1:27017
 
-Start mongodb (`mongo`) before running `npm start`
+Start mongodb (`mongod`) before running `npm start`
 
 > Missing authentication variable. Authentication will be unavailable.
 
