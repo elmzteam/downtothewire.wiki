@@ -18,8 +18,9 @@ Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/d
 ## Starting the server
 
 1. Start mongo: `mongod` (background if necessary)
-2. Run script: `npm start`
-3. Visit the homepage at [http://localhost:3000](http://localhost:3000)!
+2. Build assets: `gulp build` (optionally `gulp watch`)
+3. Run script: `npm start`
+4. Visit the homepage at [http://localhost:3000](http://localhost:3000)!
 
 ## Troubleshooting
 
@@ -39,6 +40,10 @@ Also ensure `node --version` is greater than 6. If it's not, install the latest 
 
 Start mongodb (`mongod`) before running `npm start`
 
+> Styling/images/js aren't showing up
+
+Run `gulp build` to build these assets (no need for server restart)
+
 > Missing authentication variable. Authentication will be unavailable.
 
 Export API key in order to use admin functionality: `export AUTH_SECRET=[insert key here]`
@@ -47,7 +52,7 @@ Export API key in order to use admin functionality: `export AUTH_SECRET=[insert 
 
 "That shouldn't happen" but you can initialize the posts collection as follows: (have `mongod` running)
 ```sh
-mongo
+mongo bydesign
 > db.createCollection("posts")
 ```
 
