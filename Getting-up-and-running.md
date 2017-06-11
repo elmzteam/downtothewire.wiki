@@ -1,6 +1,6 @@
 ## Requirements:
 - `git`
-- `node 6.x.x`
+- `node >=6.x.x`
 - `npm`
 - `mongodb`
 
@@ -28,7 +28,7 @@ Or download [git](https://git-scm.com/downloads), [node](https://nodejs.org/en/d
 
 To rebuild, run `rm -rf node_modules && npm install` on the repository's root directory.
 
-Also ensure `node --version` is greater than 6. If it's not, install the latest version of `node 6.x.x`.
+Also ensure `node --version` is >=6. If it's not, install the latest version of `node >=6.x.x`.
 
 ### Common errors
 
